@@ -1,54 +1,70 @@
-# Olá, eu sou a Kely Velten 👋
+# Kely Velten
+### VELTEN | Tecnologia & Processos
 
-### Tecnologia aplicada a processos reais
+**Soluções empresariais que conectam tecnologia, organização e melhoria de processos.**
 
-Sou assistente administrativa, graduanda em Análise e Desenvolvimento de Sistemas e criadora da **Kely Velten | Tecnologia & Processos**.
+Sou graduanda em **Análise e Desenvolvimento de Sistemas** e criadora da **VELTEN | Tecnologia & Processos**. Tenho mais de 10 anos de experiência na área administrativa, com atuação em rotinas financeiras, faturamento, controles e organização de informações.
 
-Tenho mais de 10 anos de experiência na área administrativa e utilizo essa bagagem para desenvolver soluções que organizem informações, reduzam retrabalho e tornem os processos mais eficientes.
+Transformo essa experiência em sistemas web, automações, planilhas e dashboards voltados a necessidades reais de empresas. Meu trabalho parte da compreensão da rotina de quem utiliza a solução, com foco em facilitar controles, reduzir retrabalho e apoiar decisões.
 
-## Sobre mim
+## Como posso contribuir
 
-* Atuo na conexão entre tecnologia, administração e melhoria de processos.
-* Gosto de transformar problemas reais em soluções simples e úteis.
-* Tenho interesse em análise de dados, automação e desenvolvimento de sistemas.
-* Valorizo ética, organização, colaboração e aprendizado contínuo.
+- **Processos e automação:** levantamento de necessidades, organização de fluxos, padronização de rotinas e desenvolvimento de controles digitais.
+- **Dados e gestão:** estruturação de informações, relatórios gerenciais e dashboards para acompanhamento de indicadores.
+- **Soluções web:** desenvolvimento de aplicações para pedidos, autorizações e organização operacional.
+- **Rotinas administrativas e financeiras:** experiência com notas fiscais, faturamento, contas a pagar e a receber, conciliação e fluxo de caixa.
 
-## Tecnologias e ferramentas
+## Competências e ferramentas
 
-* Microsoft Excel avançado
-* Power BI
-* Python - fundamentos
-* SQL - em aprendizado
-* Git e GitHub - em aprendizado
-* Zenvia Customer Cloud
-* Google Forms
-* Automação e melhoria de processos
+| Área | Aplicação |
+| --- | --- |
+| **Excel avançado** | Planilhas de gestão, controles, análises e dashboards |
+| **Power BI** | Construção de relatórios e visualizações de indicadores |
+| **Google Sheets e Google Apps Script** | Integração de dados, automação de rotinas e aplicações web |
+| **HTML, CSS e JavaScript** | Interfaces e funcionalidades para sistemas web |
+| **Git e GitHub** | Versionamento, organização e documentação de projetos |
+| **Python** | Fundamentos, com curso concluído |
+| **Google Forms e Zenvia Customer Cloud** | Coleta estruturada de informações e organização de fluxos de atendimento |
+
+Continuo aprofundando meus conhecimentos em **SQL, bancos de dados, Python e desenvolvimento front-end**, conectando os estudos à prática dos projetos.
 
 ## Projetos em destaque
 
+### Sistema Web de Pedidos — Cantinho Verde do LM
+
+Solução desenvolvida para um negócio de hortaliças, com interface para realização de pedidos e controles de apoio à gestão. O projeto conecta a experiência do cliente à organização da operação, incluindo o registro manual da data de pagamento durante a conferência pelo responsável.
+
+### Central de Compras e Autorizações
+
+Aplicação web para registrar solicitações normais e urgentes, organizar múltiplos itens e gerar autorizações com numeração automática. Inclui geração de PDF e histórico centralizado em Google Sheets, apoiando a consulta e a rastreabilidade dos registros.
+
+**Tecnologias aplicadas:** Google Apps Script e Google Sheets.
+
+### Programação de Frota
+
+Sistema web para organizar programações, rotas, volumes, motoristas e veículos. Reúne definição e gerenciamento das viagens, acompanhamento de status e histórico, com interface adaptada para uso em dispositivos móveis.
+
+**Tecnologias aplicadas:** HTML, CSS, JavaScript, Google Apps Script e Google Sheets.
+
+### Dashboard de Conformidade Fiscal
+
+Dashboard em Power BI com filtros e gráficos para acompanhar informações e indicadores fiscais. O projeto combina minha experiência com documentos e rotinas administrativas à apresentação visual de dados para análise.
+
+**Tecnologia aplicada:** Power BI.
+
 ### [Planilha de Cotação e Comparativo de Fornecedores](https://github.com/kelyvelten/planilha-cotacao-fornecedores)
 
-Solução desenvolvida em Excel para organizar cotações, comparar preços e identificar a melhor proposta para cada produto, reduzindo conferências manuais e apoiando decisões de compra.
+Solução em Excel para organizar cotações, comparar preços por produto e apoiar a escolha de fornecedores.
 
-### Dashboard Fiscal em Power BI
+**Tecnologia aplicada:** Excel.
 
-Projeto em desenvolvimento para transformar dados fiscais em indicadores e visualizações que facilitem o acompanhamento e a análise das informações.
+## Oportunidades e parcerias
 
-### Sistema de Gestão de Pedidos e Rotas
+Busco oportunidades em **análise financeira, administrativa, de processos e de dados**, nas quais possa unir experiência de negócio e tecnologia.
 
-Projeto voltado à organização de pedidos, carregamentos, rotas, relatórios e etiquetas, substituindo controles manuais e planilhas extensas.
+Pela **VELTEN**, desenvolvo soluções para empresas que precisam organizar suas rotinas, melhorar controles e digitalizar processos, incluindo planilhas, dashboards, sistemas web e consultoria em processos.
 
-## Atualmente estou aprendendo
+## Contato
 
-* Power BI e análise de dados
-* SQL e bancos de dados
-* Git e GitHub
-* Desenvolvimento front-end
-* Automação de processos
-
-## Vamos nos conectar?
-
-* [LinkedIn](https://www.linkedin.com/in/eukelyvelten)
-* [Instagram profissional](https://www.instagram.com/kelyvelten.tecnologia)
-
-Estou aberta a conexões, projetos e oportunidades nas áreas de tecnologia, dados, automação e melhoria de processos.
+- [LinkedIn](https://www.linkedin.com/in/eukelyvelten)
+- [Instagram profissional](https://www.instagram.com/kelyvelten.tecnologia)
