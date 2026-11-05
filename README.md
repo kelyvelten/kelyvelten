@@ -1,5 +1,6 @@
-# Kely Velten
-### VELTEN | Tecnologia & Processos
+# VELTEN | Tecnologia & Processos
+
+**Kely Velten — soluções empresariais, automação e análise de dados.**
 
 **Soluções empresariais que conectam tecnologia, organização e melhoria de processos.**
 
@@ -32,7 +33,7 @@ Continuo aprofundando meus conhecimentos em **SQL, bancos de dados, Python e des
 
 ### Sistema Web de Pedidos — Cantinho Verde do LM
 
-Solução desenvolvida para um negócio de hortaliças, com interface para realização de pedidos e controles de apoio à gestão. O projeto conecta a experiência do cliente à organização da operação, incluindo o registro manual da data de pagamento durante a conferência pelo responsável.
+Sistema web desenvolvido para um negócio de hortaliças, com interface para realização de pedidos e controles de apoio à gestão. Integra o recebimento de pedidos à organização da operação e à conferência de pagamentos pelo responsável.
 
 ### Central de Compras e Autorizações
 
@@ -52,11 +53,9 @@ Dashboard em Power BI com filtros e gráficos para acompanhar informações e in
 
 **Tecnologia aplicada:** Power BI.
 
-### [Planilha de Cotação e Comparativo de Fornecedores](https://github.com/kelyvelten/planilha-cotacao-fornecedores)
+### Projeto complementar
 
-Solução em Excel para organizar cotações, comparar preços por produto e apoiar a escolha de fornecedores.
-
-**Tecnologia aplicada:** Excel.
+[**Planilha de Cotação e Comparativo de Fornecedores**](https://github.com/kelyvelten/planilha-cotacao-fornecedores) — solução em Excel para organizar cotações e comparar preços por produto, com repositório público.
 
 ## Oportunidades e parcerias
 
