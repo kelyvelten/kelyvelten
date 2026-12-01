@@ -23,6 +23,7 @@ Transformo essa experiência em sistemas web, automações, planilhas e dashboar
 | **Power BI** | Construção de relatórios e visualizações de indicadores |
 | **Google Sheets e Google Apps Script** | Integração de dados, automação de rotinas e aplicações web |
 | **HTML, CSS e JavaScript** | Interfaces e funcionalidades para sistemas web |
+| **SQL e PostgreSQL** | Modelagem relacional, consultas com JOIN, filtros, agregações e manipulação de dados em projetos acadêmicos |
 | **Git e GitHub** | Versionamento, organização e documentação de projetos |
 | **Python** | Fundamentos, com curso concluído |
 | **Google Forms e Zenvia Customer Cloud** | Coleta estruturada de informações e organização de fluxos de atendimento |
@@ -30,6 +31,12 @@ Transformo essa experiência em sistemas web, automações, planilhas e dashboar
 Continuo aprofundando meus conhecimentos em **SQL, bancos de dados, Python e desenvolvimento front-end**, conectando os estudos à prática dos projetos.
 
 ## Projetos em destaque
+
+### [KV Agenda — Banco de Dados Relacional](https://github.com/kelyvelten/kv-agenda-database)
+
+Projeto acadêmico de portfólio para gestão de agendamentos de salões de beleza e estética. Inclui 13 tabelas, modelagem DER, normalização até a terceira forma normal (3FN), chaves e restrições de integridade referencial. Cinco scripts SQL de criação, povoamento, consultas gerenciais, atualização e exclusão foram executados em ambiente local com dados fictícios. O repositório inclui o diagrama e a documentação técnica de execução.
+
+**Tecnologias aplicadas:** PostgreSQL, pgAdmin 4 e SQL (DDL e DML).
 
 ### Sistema Web de Pedidos — Cantinho Verde do LM
 
